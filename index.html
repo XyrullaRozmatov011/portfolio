@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+  <style>
+    .modal-backdrop.show {
+      opacity: 0.80 !important;
+      background-color: #000 !important;
+    }
+  </style>
+
+  <div class="container mt-4">
+    <header class="bg-primary bg-gradient text-white text-center py-5">
+      <div class="container">
+        <h1 class="fw-bold text-warning">Portfolio</h1>
+        <p>Veb dasturchi va grafik dizayner</p>
+        <a href="#projects" class="btn btn-light">Mening ishlarim</a>
+      </div>
+    </header>
+  </div>
+
+
+  <section id="projects" class="container my-5">
+    <h2 class="text-center mb-4">Mening ishlarim</h2>
+    <div class="row g-4">
+
+      <div class="col-md-12 col-lg-4">
+        <div class="card shadow-sm">
+          <img src="https://picsum.photos/600/300?random1" class="card-img-top" alt="Veb sayt loyihasi">
+          <div class="card-body">
+            <h5 class="card-title">Veb sayt loyihasi</h5>
+            <p class="card-text small text-muted">Responsive dizayn va zamonaviy ko‘rinishdagi sayt.</p>
+            <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal"
+              data-bs-target="#modal1">Batafsil</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm">
+          <img src="https://picsum.photos/600/300?random2" class="card-img-top" alt="Mobil ilova">
+          <div class="card-body">
+            <h5 class="card-title">Mobil ilova</h5>
+            <p class="card-text small text-muted">iOS va Android uchun zamonaviy mobil ilova.</p>
+            <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal"
+              data-bs-target="#modal2">Batafsil</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm">
+          <img src="https://picsum.photos/600/300?random3" class="card-img-top" alt="E-commerce platformasi">
+          <div class="card-body">
+            <h5 class="card-title">E-commerce platformasi</h5>
+            <p class="card-text small text-muted">Onlayn do‘kon uchun to‘liq funksional platforma.</p>
+            <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal"
+              data-bs-target="#modal3">Batafsil</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-lg-4">
+        <div class="card shadow-sm">
+          <img src="https://picsum.photos/600/300?random4" class="card-img-top" alt="Blog sayti">
+          <div class="card-body">
+            <h5 class="card-title">Blog sayti</h5>
+            <p class="card-text small text-muted">Kontent boshqaruv tizimiga ega blog.</p>
+            <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal"
+              data-bs-target="#modal4">Batafsil</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-lg-4">
+        <div class="card shadow-sm">
+          <img src="https://picsum.photos/600/300?random5" class="card-img-top" alt="Korporativ sayt">
+          <div class="card-body">
+            <h5 class="card-title">Korporativ sayt</h5>
+            <p class="card-text small text-muted">Kompaniya uchun professional veb-sayt.</p>
+            <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal"
+              data-bs-target="#modal5">Batafsil</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-lg-4">
+        <div class="card shadow-sm">
+          <img src="https://picsum.photos/600/300?random6" class="card-img-top" alt="Grafik dizayn">
+          <div class="card-body">
+            <h5 class="card-title">Grafik dizayn</h5>
+            <p class="card-text small text-muted">Brending va vizual identifikatsiya loyihasi.</p>
+            <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal"
+              data-bs-target="#modal6">Batafsil</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="modal fade" id="modal1" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title"><i class="bi bi-window"></i> Veb sayt loyihasi</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img src="https://picsum.photos/600/300?random1" class="img-fluid mb-3 rounded">
+          <h6 class="fw-bold">Modern Portfolio Website</h6>
+          <p class="small text-muted">
+            Bu loyiha zamonaviy Bootstrap 5 yordamida ishlab chiqilgan. Unda responsive dizayn, interaktiv komponentlar
+            va silliq animatsiyalar qo‘llanilgan.
+          </p>
+          <div class="row text-start px-3">
+            <div class="col-md-6">
+              <p class="fw-bold mb-1">Ishlatilgan texnologiyalar:</p>
+              <ul class="list-unstyled small">
+                <li>✔ HTML5 & CSS3</li>
+                <li>✔ Bootstrap 5</li>
+                <li>✔ JavaScript</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <p class="fw-bold mb-1">Xususiyatlar:</p>
+              <ul class="list-unstyled small text-centr">
+                <li>⭐ Responsive dizayn</li>
+                <li>⭐ Tez yuklanish</li>
+                <li>⭐ SEO optimallashtirilgan</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <button class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal"><i class="bi bi-globe2"></i> Saytni
+            ko‘rish</button>
+          <button class="btn btn-primary btn-sm" data-bs-dismiss="modal">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal2" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title"><i class="bi bi-phone"></i> Mobil ilova</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img src="https://picsum.photos/600/300?random2" class="img-fluid mb-3 rounded">
+          <h6 class="fw-bold">Modern Portfolio Website</h6>
+          <p class="small text-muted">
+            Bu loyiha zamonaviy Bootstrap 5 yordamida ishlab chiqilgan. Unda responsive dizayn, interaktiv komponentlar
+            va silliq animatsiyalar qo‘llanilgan.
+          </p>
+          <div class="row text-start px-3">
+            <div class="col-md-6">
+              <p class="fw-bold mb-1">Ishlatilgan texnologiyalar:</p>
+              <ul class="list-unstyled small">
+                <li>✔ HTML5 & CSS3</li>
+                <li>✔ Bootstrap 5</li>
+                <li>✔ JavaScript</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <p class="fw-bold mb-1">Xususiyatlar:</p>
+              <ul class="list-unstyled small">
+                <li>⭐ Responsive dizayn</li>
+                <li>⭐ Tez yuklanish</li>
+                <li>⭐ SEO optimallashtirilgan</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <button class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal"><i class="bi bi-globe2"></i> Saytni
+            ko‘rish</button>
+          <button class="btn btn-primary btn-sm" data-bs-dismiss="modal">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal3" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title"><i class="bi bi-cart"></i> E-commerce platformasi</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img src="https://picsum.photos/600/300?random3" class="img-fluid mb-3 rounded">
+          <h6 class="fw-bold">Modern Portfolio Website</h6>
+          <p class="small text-muted">
+            Bu loyiha zamonaviy Bootstrap 5 yordamida ishlab chiqilgan. Unda responsive dizayn, interaktiv komponentlar
+            va silliq animatsiyalar qo‘llanilgan.
+          </p>
+          <div class="row text-start px-3">
+            <div class="col-md-6">
+              <p class="fw-bold mb-1">Ishlatilgan texnologiyalar:</p>
+              <ul class="list-unstyled small">
+                <li>✔ HTML5 & CSS3</li>
+                <li>✔ Bootstrap 5</li>
+                <li>✔ JavaScript</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <p class="fw-bold mb-1">Xususiyatlar:</p>
+              <ul class="list-unstyled small">
+                <li>⭐ Responsive dizayn</li>
+                <li>⭐ Tez yuklanish</li>
+                <li>⭐ SEO optimallashtirilgan</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <button class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal"><i class="bi bi-globe2"></i> Saytni
+            ko‘rish</button>
+          <button class="btn btn-primary btn-sm" data-bs-dismiss="modal">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal4" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title"><i class="bi bi-journal-text"></i> Blog sayti</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img src="https://picsum.photos/600/300?random4" class="img-fluid mb-3 rounded">
+          <h6 class="fw-bold">Modern Portfolio Website</h6>
+          <p class="small text-muted">
+            Bu loyiha zamonaviy Bootstrap 5 yordamida ishlab chiqilgan. Unda responsive dizayn, interaktiv komponentlar
+            va silliq animatsiyalar qo‘llanilgan.
+          </p>
+          <div class="row text-start px-3">
+            <div class="col-md-6">
+              <p class="fw-bold mb-1">Ishlatilgan texnologiyalar:</p>
+              <ul class="list-unstyled small">
+                <li>✔ HTML5 & CSS3</li>
+                <li>✔ Bootstrap 5</li>
+                <li>✔ JavaScript</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <p class="fw-bold mb-1">Xususiyatlar:</p>
+              <ul class="list-unstyled small">
+                <li>⭐ Responsive dizayn</li>
+                <li>⭐ Tez yuklanish</li>
+                <li>⭐ SEO optimallashtirilgan</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <button class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal"><i class="bi bi-globe2"></i> Saytni
+            ko‘rish</button>
+          <button class="btn btn-primary btn-sm" data-bs-dismiss="modal">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal5" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title"><i class="bi bi-building"></i> Korporativ sayt</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img src="https://picsum.photos/600/300?random5" class="img-fluid mb-3 rounded">
+          <h6 class="fw-bold">Modern Portfolio Website</h6>
+          <p class="small text-muted">
+            Bu loyiha zamonaviy Bootstrap 5 yordamida ishlab chiqilgan. Unda responsive dizayn, interaktiv komponentlar
+            va silliq animatsiyalar qo‘llanilgan.
+          </p>
+          <div class="row text-start px-3">
+            <div class="col-md-6">
+              <p class="fw-bold mb-1">Ishlatilgan texnologiyalar:</p>
+              <ul class="list-unstyled small">
+                <li>✔ HTML5 & CSS3</li>
+                <li>✔ Bootstrap 5</li>
+                <li>✔ JavaScript</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <p class="fw-bold mb-1">Xususiyatlar:</p>
+              <ul class="list-unstyled small">
+                <li>⭐ Responsive dizayn</li>
+                <li>⭐ Tez yuklanish</li>
+                <li>⭐ SEO optimallashtirilgan</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <button class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal"><i class="bi bi-globe2"></i> Saytni
+            ko‘rish</button>
+          <button class="btn btn-primary btn-sm" data-bs-dismiss="modal">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal6" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title"><i class="bi bi-brush"></i> Grafik dizayn</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img src="https://picsum.photos/600/300?random6" class="img-fluid mb-3 rounded">
+          <h6 class="fw-bold">Modern Portfolio Website</h6>
+          <p class="small text-muted">
+            Bu loyiha zamonaviy Bootstrap 5 yordamida ishlab chiqilgan. Unda responsive dizayn, interaktiv komponentlar
+            va silliq animatsiyalar qo‘llanilgan.
+          </p>
+          <div class="row text-start px-3">
+            <div class="col-md-6">
+              <p class="fw-bold mb-1">Ishlatilgan texnologiyalar:</p>
+              <ul class="list-unstyled small">
+                <li>✔ HTML5 & CSS3</li>
+                <li>✔ Bootstrap 5</li>
+                <li>✔ JavaScript</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <p class="fw-bold mb-1">Xususiyatlar:</p>
+              <ul class="list-unstyled small">
+                <li>⭐ Responsive dizayn</li>
+                <li>⭐ Tez yuklanish</li>
+                <li>⭐ SEO optimallashtirilgan</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+          <button class="btn btn-outline-secondary btn-sm justify-betwen" data-bs-dismiss="modal"><i
+              class="bi bi-globe2"></i> Saytni ko‘rish</button>
+          <button class="btn btn-primary btn-sm" data-bs-dismiss="modal">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
